@@ -1,6 +1,6 @@
 # 🌤️ Weather Dashboard ☁️
 
-> A real-time web application that allows users to monitor atmospheric data for cities worldwide. Built to provide an intuitive interface for checking current conditions like temperature and humidity using live external data.
+A real-time web application that allows users to monitor atmospheric data for cities worldwide. Built to provide an intuitive interface for checking current conditions like temperature and humidity using live external data.
 
 ---
 
